@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SailMate</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>⛵ SailMate</h1>
+    <nav>
+      <button onclick="showSection('concepts')">Concepts</button>
+      <button onclick="showSection('safety')">Safety Tips</button>
+      <button onclick="showSection('knots')">Knots</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="concepts" class="content active">
+      <h2>Key Sailing Concepts</h2>
+      <p>Understand the basics of sailing: wind direction, points of sail, and boat parts.</p>
+    </section>
+
+    <section id="safety" class="content">
+      <h2>Safety Tips</h2>
+      <ul>
+        <li>Always wear a lifejacket.</li>
+        <li>Check the weather forecast before sailing.</li>
+        <li>Carry a whistle or signaling device.</li>
+        <li>Never sail alone as a beginner.</li>
+      </ul>
+    </section>
+
+    <section id="knots" class="content">
+      <h2>Essential Knots</h2>
+      <p>Learn essential knots: bowline, clove hitch, and figure-eight knot.</p>
+      <img src="assets/bowline.png" alt="Bowline knot" class="knot-image">
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ for beginner sailors. © 2025 SailMate</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
